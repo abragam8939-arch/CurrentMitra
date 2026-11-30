@@ -1,16 +1,122 @@
-# React + Vite
+# ⚡ CurrentMitra
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Your electricity, made simple.
 
-Currently, two official plugins are available:
+CurrentMitra is a multilingual, voice-first electricity assistant designed to make electricity-related information easier to understand and access.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+It focuses on people who struggle with high electricity bills, power interruptions, or complicated mobile applications.
 
-## React Compiler
+## 🌍 Supported Languages
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- English
+- தமிழ் (Tamil)
+- हिन्दी (Hindi)
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🎙️ Voice-based interaction
+- 💬 Text-based questions and responses
+- 🔊 Multilingual voice responses
+- 💡 Electricity bill awareness and explanations
+- ⚡ Energy-saving suggestions
+- 🔌 Power interruption and safety guidance
+- 📱 Simple, accessible user interface
+
+## 🛠️ Technology Stack
+
+- React.js
+- Vite
+- JavaScript
+- CSS
+- Web Speech API
+- Edge TTS (pre-generated Tamil audio)
+- Docker
+- Nginx
+
+## 🚀 Run Locally
+
+Requirements:
+- Node.js
+- npm
+
+Clone the repository:
+
+```bash
+git clone https://github.com/abragam8939-arch/CurrentMitra.git
+```
+
+Enter the project directory:
+
+```bash
+cd CurrentMitra
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 🐳 Run Using Docker
+
+Make sure Docker Desktop is running.
+
+Build and start:
+
+```bash
+docker compose up --build -d
+```
+
+Open:
+
+```text
+http://localhost:8080
+```
+
+To stop:
+
+```bash
+docker compose down
+```
+
+## 🔊 Tamil Voice Generation
+
+Tamil voice responses use pre-generated audio files.
+
+To generate them again, install Python and Edge TTS:
+
+```bash
+python -m pip install edge-tts
+```
+
+Then run:
+
+```bash
+python generate_tamil_audio.py
+```
+
+The generated audio files are stored in the `public` directory.
+
+## ⚙️ Project Limitations
+
+- Responses are generated using local rule-based logic.
+- The current prototype does not connect to live electricity-board systems.
+- It does not retrieve real-time outage information or calculate official electricity bills.
+- Speech recognition depends on browser support and permissions.
+- Tamil audio files are included in the repository.
+
+## 🎯 Vision
+
+To make electricity information more accessible through simple, multilingual voice interaction, especially for people who find traditional digital services difficult to use.
+
+---
+
+**CurrentMitra — Making electricity easier for everyone.**
